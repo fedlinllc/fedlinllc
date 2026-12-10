@@ -18,7 +18,6 @@
 |------|--------------|
 | [**fedlin-pqc-toolkit**](https://github.com/fedlinllc/fedlin-pqc-toolkit) | Finds the cryptography a system uses, records it as a CycloneDX CBOM, and judges it against NIST's post-quantum transition (FIPS 203/204/205, NIST IR 8547, CNSA 2.0). Apache-2.0. |
 | [**security-headers-scanner**](https://github.com/fedlinllc/security-headers-scanner) | Checks a site's HTTP security headers. Also available in the browser at [fedlin.com/scan](https://fedlin.com/scan/). |
-| [**fedlin-azure-secure-cicd**](https://github.com/fedlinllc/fedlin-azure-secure-cicd) | Credentialless GitHub Actions to Azure through OIDC, with least-privilege roles. |
 
 Free scans without installing anything: [post-quantum TLS](https://fedlin.com/scan/post-quantum-tls/), [security headers](https://fedlin.com/scan/security-headers/) and [domain security](https://fedlin.com/scan/domain-security/).
 
