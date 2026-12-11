@@ -36,4 +36,4 @@ Every engagement is scoped first. See [fedlin.com/services](https://fedlin.com/s
 
 ## Contact
 
-Jeremiah Coakley, Principal Security Architect. [Book a scoping call](https://fedlin.com/book/) or connect on [LinkedIn](https://linkedin.com/in/jerecom).
+Jeremiah Coakley, Principal Cybersecurity Consultant. [Book a scoping call](https://fedlin.com/book/) or connect on [LinkedIn](https://linkedin.com/in/jerecom).
